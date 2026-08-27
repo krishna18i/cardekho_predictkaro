@@ -1,0 +1,4 @@
+﻿import streamlit as st
+from pages._shared import setup_page
+setup_page('About', '◌')
+st.html('''<section class="page-intro"><p class="section-label">ABOUT THE PLATFORM</p><h1>Valuation, made more approachable.</h1><p>CarDekho Predict Karo is a machine-learning based used-car valuation application built to turn a few car details into a practical resale estimate.</p></section><div class="workflow-card"><div><b>01</b><h3>Vehicle details</h3><p>Share the essentials about your car.</p></div><div class="workflow-arrow">→</div><div><b>02</b><h3>Data processing</h3><p>Your details are prepared consistently.</p></div><div class="workflow-arrow">→</div><div><b>03</b><h3>Estimated value</h3><p>Receive an indicative resale value.</p></div></div><section class="section-heading"><p class="section-label">TECHNOLOGY</p><h2>Built with dependable tools.</h2><p>Python · Pandas · Scikit-learn · Streamlit · Random Forest</p></section>''')
