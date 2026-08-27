@@ -151,23 +151,17 @@ A Random Forest can capture these types of non-linear relationships and interact
 
 It also provides an ensemble of decision trees instead of relying on a single tree, which makes it a practical choice for this type of tabular regression problem.
 
-### If you tested multiple models
 
-If your notebook contains results from multiple algorithms, this is where they should be documented.
-
-For example:
-
-| Model             |            R² |           MAE |          RMSE |
-| ----------------- | ------------: | ------------: | ------------: |
-| Linear Regression |   `ADD VALUE` |   `ADD VALUE` |   `ADD VALUE` |
-| Decision Tree     |   `ADD VALUE` |   `ADD VALUE` |   `ADD VALUE` |
-| Random Forest     | **ADD VALUE** | **ADD VALUE** | **ADD VALUE** |
+| Model             |         R² |           MAE  |          RMSE  |
+| Linear Regression |   0.699805 | 179165.083785  |  395307.605779 |
+| Decision Tree     |  0.870156  |  122464.420478 | 294080.695736  |
+| Random Forest     | 0.938100   | 99399.580495   | 215864.24558   |
 
 Based on the actual validation results, the model that performed best was selected for the final application.
 
-**Only keep this comparison if you actually trained and evaluated these models.**
 
-If you only trained Random Forest, simply say that Random Forest was selected based on the characteristics of the problem and your experimentation.
+
+
 
 ---
 
@@ -191,13 +185,12 @@ Root Mean Squared Error gives more weight to larger errors, so it helps identify
 
 ### Results
 
-Replace the following with the actual results from your model:
+Final Model: Random Forest Regressor
 
-| Metric   |         Result |
-| -------- | -------------: |
-| R² Score | **YOUR VALUE** |
-| MAE      | **YOUR VALUE** |
-| RMSE     | **YOUR VALUE** |
+| Metric   |      Result |          
+| R² Score |     0.9381  |
+| MAE      | 99399.5805  |
+| RMSE     | 215864.2456 |
 
 I prefer showing the actual metrics here rather than describing the model as "highly accurate" without evidence.
 
